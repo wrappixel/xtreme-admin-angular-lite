@@ -1,12 +1,6 @@
 # <a href="https://xtreme-angular-free.netlify.app/dashboard">Xtreme Admin Angular Free</a>
 Xtreme Angular Admin Dashboard
 
-<!-- Main image of Template -->
-<a target="_blank" href="https://www.wrappixel.com/templates/xtreme-angular-lite/">
-  <img src="https://www.wrappixel.com/wp-content/uploads/edd/2020/04/xtreme-angular-lite-y.jpg" />
-</a>
-
-
 # Compare with Premium Version 🌓
 
 <table>
@@ -27,10 +21,10 @@ Xtreme Angular Admin Dashboard
 </tr>
 <tr>
   <td>
-      <a href="https://www.wrappixel.com/templates/xtreme-angular-lite/">Download Now</a>
+      <a href="https://wrappixel.com/templates/xtreme-angular-lite"><b>Download Now</b></a>
   </td>
   <td>
-    <a href="https://www.wrappixel.com/templates/xtreme-angular-admin/?ref=33">Purchase Now</a>
+    <a href="https://wrappixel.com/templates/xtreme-angular-admin?ref=33"><b>Purchase Now</b></a>
   </td>
 </tr>
 <tr>
@@ -134,12 +128,12 @@ Xtreme Angular Admin Dashboard
 
 # Upgrade to Premium version
 
-<a target="_blank" href="https://www.wrappixel.com/templates/xtreme-angular-admin/?ref=33">
+<a target="_blank" href="https://wrappixel.com/templates/xtreme-angular-admin?ref=33">
   <img src="https://www.wrappixel.com/wp-content/uploads/edd/2024/05/xtreme-angular-admin-wpn.jpg" alt="">
 </a>
 <p>
   Checkout our premium version of Xtreme Angular Admin Dashboard Template for lots more features and ready to use page templates.<br>
-  <a href="https://xtreme-angular-main.netlify.app/dashboard/classic">Check Live Preview</a> | <a href="https://www.wrappixel.com/templates/xtreme-angular-admin/?ref=33">Download</a>
+  <a href="https://xtreme-angular-main.netlify.app/dashboard/classic">Check Live Preview</a> | <a href="https://wrappixel.com/templates/xtreme-angular-admin?ref=33"><b>Download</b></a>
 </p>
 
 <!-- Versions of Template -->
@@ -156,22 +150,22 @@ Xtreme Angular Admin Dashboard
 <tbody>
 <tr>
 <td>
-  <a href="https://www.wrappixel.com/templates/xtreme-angular-admin/?ref=33" width="150px">
+  <a href="https://wrappixel.com/templates/xtreme-angular-admin?ref=33" width="150px">
     <img src="https://www.wrappixel.com/wp-content/uploads/edd/2024/05/xtreme-angular-admin-wpn.jpg" alt="" style="max-width:150px;">
   </a>
 </td>
 <td>
-  <a href="https://www.wrappixel.com/templates/xtreme-react-redux-admin/?ref=33" rel="nofollow" width="150px">
+  <a href="https://wrappixel.com/templates/xtreme-react-redux-admin?ref=33" rel="nofollow" width="150px">
     <img src="https://www.wrappixel.com/wp-content/uploads/edd/2024/05/xtreme-react-admin-wpn.jpg" alt="" style="max-width:150px;">
   </a>
 </td>
 <td>
-  <a href="https://www.wrappixel.com/templates/xtreme-nextjs-admin-dashboard/?ref=33" rel="nofollow" width="150px">
+  <a href="https://wrappixel.com/templates/xtreme-nextjs-admin-dashboard?ref=33" rel="nofollow" width="150px">
     <img src="https://www.wrappixel.com/wp-content/uploads/edd/2024/05/xtreme-nextjs-admin-wpn.jpg" alt="" style="max-width:150px;">
   </a>
 </td>
 <td>
-  <a href="https://www.wrappixel.com/templates/xtreme-vuesax-admin-pro/?ref=33" rel="nofollow" width="150px">
+  <a href="https://wrappixel.com/templates/xtreme-vuesax-admin-pro?ref=33" rel="nofollow" width="150px">
     <img src="https://www.wrappixel.com/wp-content/uploads/edd/2020/04/xtreme-vuesax-admin-y.jpg" alt="" style="max-width:150px;">
   </a>
 </td>
@@ -187,17 +181,17 @@ Xtreme Angular Admin Dashboard
 
 <!-- Useful Links of Template -->
 # Useful Links
-- <p><a href="https://www.wrappixel.com/">Admin Theme</a> from Wrappixel</p>
-- <p><a href="https://www.wrappixel.com/templates/materialpro/">Bootstrap Themes</a> from Wrappixel</p>
-- <p><a href="https://www.wrappixel.com/templates/materialpro-lite/">Free Bootstrap Admin Templates</a> from Wrappixel</p>
-- <p><a href="https://www.wrappixel.com/templates/materialpro-react-redux-admin/">React Bootstrap Template</a> from Wrappixel</p>
-- <p><a href="https://www.wrappixel.com/templates/materialpro-vuetify-admin/">Vuejs Templates</a> from Wrappixel</p>
+- <p><a href="https://wrappixel.com"><b>Admin Theme</b></a> from Wrappixel</p>
+- <p><a href="https://wrappixel.com/templates/materialpro"><b>Bootstrap Themes</b></a> from Wrappixel</p>
+- <p><a href="https://wrappixel.com/templates/materialpro-lite"><b>Free Bootstrap Admin Templates</b></a> from Wrappixel</p>
+- <p><a href="https://wrappixel.com/templates/materialpro-react-redux-admin"><b>React Bootstrap Template</b></a> from Wrappixel</p>
+- <p><a href="https://wrappixel.com/templates/materialpro-vuetify-admin"><b>Vuejs Templates</b></a> from Wrappixel</p>
 
 
 <!-- Licensing of Template -->
 # Licensing
-- <p>Copyright 2024 Wrappixel <a href="https://www.wrappixel.com/">https://wrappixel.com/</a></p>
-- <p>Licensed under MIT <a href="https://www.wrappixel.com/license/">https://wrappixel.com/license/</a></p>
+- <p>Copyright 2024 Wrappixel <a href="https://wrappixel.com"><b>https://wrappixel.com</b></a></p>
+- <p>Licensed under MIT <a href="https://wrappixel.com/license"><b>https://wrappixel.com/license</b></a></p>
 
 
 <!-- Social Media of Adminmart -->
@@ -209,4 +203,3 @@ Xtreme Angular Admin Dashboard
 - <p>Medium: <a href="https://medium.com/wrappixel">https://medium.com/wrappixel</a></p>
 - <p>Discord: <a href="https://discord.com/invite/eMzE8F6Wqs">https://discord.com/invite/eMzE8F6Wqs</a></p>
 - <p>Youtube: <a href="https://www.youtube.com/channel/UCdFDlrhIchtxF8EmxejUPGQ">https://www.youtube.com/channel/UCdFDlrhIchtxF8EmxejUPGQ</a></p>
-
